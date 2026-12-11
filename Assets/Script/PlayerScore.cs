@@ -1,6 +1,5 @@
 using UnityEngine;
 
-using UnityEngine;
 
 public class PlayerScore : MonoBehaviour
 {
@@ -12,7 +11,7 @@ public class PlayerScore : MonoBehaviour
         _session = FindObjectOfType<GameSession>();
     }
 
-    public int TotalCoins => _session != null ? _session.Data.Coin : 0;
+    public int TotalCoins => _session != null ? _session.Data.Inventory.Count("Coin") : 0;
     public int TotalScore => _totalScore;
 
     public void CollectCoin(int value)
@@ -20,8 +19,8 @@ public class PlayerScore : MonoBehaviour
         _totalScore += value;
         if (_session != null)
         {
-            _session.Data.Coin += 1;
-            Debug.Log($"Собрано монет: {_session.Data.Coin}");
+            _session.Data.Inventory.Add("Coin", value);
+            Debug.Log($"Собрано монет: {TotalCoins}");
         }
     }
 
@@ -29,8 +28,7 @@ public class PlayerScore : MonoBehaviour
     {
         if (_session != null)
         {
-            _session.Data.Coin -= amount;
-            if (_session.Data.Coin < 0) _session.Data.Coin = 0;
+            _session.Data.Inventory.Remove("Coin", amount);
         }
     }
 }

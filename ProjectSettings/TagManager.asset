@@ -19,7 +19,7 @@ TagManager:
   - Interactables
   - Trash
   - Enemy
-  - 
+  - Collectables
   - 
   - 
   - 
@@ -54,4 +54,7 @@ TagManager:
     locked: 0
   - name: Enemy
     uniqueID: 1595158541
+    locked: 0
+  - name: Creatures
+    uniqueID: 3024338715
     locked: 0

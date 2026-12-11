@@ -6,13 +6,16 @@ public class GameSession : MonoBehaviour
     public PlayerData Data => _data;
 
     private int _startHp;
+
+   
     private int _startCoins;
-    private bool _isArmedStart;
-    private int _startSwordAmount;
+    private int _startSwords;
+
+   
+   
 
     private void Awake()
     {
-
         var sessions = FindObjectsOfType<GameSession>();
         if (sessions.Length > 1)
         {
@@ -21,17 +24,33 @@ public class GameSession : MonoBehaviour
         }
 
         DontDestroyOnLoad(gameObject);
+
+       
         _startHp = _data.Hp;
-        _startCoins = _data.Coin;
-        _isArmedStart = _data.IsArmed;
-        _startSwordAmount = _data.SwordAmount;
+
+       
+        _startCoins = _data.Inventory.Count("Coin");
+        _startSwords = _data.Inventory.Count("Sword");
     }
 
     public void ResetToStart()
     {
         _data.Hp = _startHp;
-        _data.Coin = _startCoins;
-        _data.IsArmed = _isArmedStart;
-        _data.SwordAmount = _startSwordAmount;
+
+       
+        int currentCoins = _data.Inventory.Count("Coin");
+        if (currentCoins > 0)
+            _data.Inventory.Remove("Coin", currentCoins); 
+
+        if (_startCoins > 0)
+            _data.Inventory.Add("Coin", _startCoins); 
+
+       
+        int currentSwords = _data.Inventory.Count("Sword");
+        if (currentSwords > 0)
+            _data.Inventory.Remove("Sword", currentSwords);
+
+        if (_startSwords > 0)
+            _data.Inventory.Add("Sword", _startSwords);
     }
 }

@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 6640835258863672085}
   - component: {fileID: 8594804663803063981}
   - component: {fileID: 5736999730299507398}
+  - component: {fileID: 8714601569130568861}
   m_Layer: 10
   m_Name: 4
   m_TagString: Untagged
@@ -166,6 +167,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &8714601569130568861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 92718754661066238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 214156ce835fdfd45bef6ba73877a4cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _freezeDelay: 3
 --- !u!1 &515180911096141879
 GameObject:
   m_ObjectHideFlags: 0
@@ -178,6 +192,7 @@ GameObject:
   - component: {fileID: 6174838465494411135}
   - component: {fileID: 4531952943629346189}
   - component: {fileID: 5833317660778209809}
+  - component: {fileID: 6263654966908489569}
   m_Layer: 10
   m_Name: 3
   m_TagString: Untagged
@@ -330,6 +345,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &6263654966908489569
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 515180911096141879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 214156ce835fdfd45bef6ba73877a4cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _freezeDelay: 3
 --- !u!1 &6328577294100924577
 GameObject:
   m_ObjectHideFlags: 0
@@ -342,6 +370,7 @@ GameObject:
   - component: {fileID: 8476600957017180605}
   - component: {fileID: 7499231782783100651}
   - component: {fileID: 5558386969077399959}
+  - component: {fileID: 8305549340669350230}
   m_Layer: 10
   m_Name: 2
   m_TagString: Untagged
@@ -494,6 +523,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &8305549340669350230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6328577294100924577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 214156ce835fdfd45bef6ba73877a4cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _freezeDelay: 3
 --- !u!1 &7327923918305624295
 GameObject:
   m_ObjectHideFlags: 0
@@ -504,6 +546,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3929176556299875820}
   - component: {fileID: -7717260974804150904}
+  - component: {fileID: 6552251743866066882}
   m_Layer: 10
   m_Name: DestroyedParticles
   m_TagString: Untagged
@@ -557,6 +600,19 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &6552251743866066882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7327923918305624295}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 214156ce835fdfd45bef6ba73877a4cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _freezeDelay: 1
 --- !u!1 &7497050313421331566
 GameObject:
   m_ObjectHideFlags: 0
@@ -569,6 +625,7 @@ GameObject:
   - component: {fileID: 2809342750921352197}
   - component: {fileID: 794125448842296}
   - component: {fileID: 3016200587352227700}
+  - component: {fileID: 3891982607840395817}
   m_Layer: 10
   m_Name: 5
   m_TagString: Untagged
@@ -722,3 +779,16 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &3891982607840395817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7497050313421331566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 214156ce835fdfd45bef6ba73877a4cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _freezeDelay: 3
